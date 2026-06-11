@@ -1,0 +1,54 @@
+{
+  "day": 2,
+  "level": "A1",
+  "title": "Немецкий язык A1 - День 2",
+  "tasks": [
+    {
+      "type": "text_input",
+      "question": "Как переводится слово 'Katze' на русский?",
+      "correct_answer": "кошка",
+      "explanation": "Katze - это кошка",
+      "id": 1
+    },
+    {
+      "type": "text_input",
+      "question": "Как переводится 'Apfel'?",
+      "correct_answer": "яблоко",
+      "explanation": "Apfel - яблоко",
+      "id": 2
+    },
+    {
+      "type": "grammar",
+      "question": "Вставьте правильный предлог: Ich gehe ___ die Schule.",
+      "options": [
+        "in",
+        "auf",
+        "zu",
+        "nach"
+      ],
+      "correct_answer": 0,
+      "explanation": "in die Schule - в школу",
+      "id": 3
+    },
+    {
+      "type": "text_input",
+      "question": "Как будет 'до свидания' по-немецки?",
+      "correct_answer": "Auf Wiedersehen",
+      "explanation": "Auf Wiedersehen - до свидания",
+      "id": 4
+    },
+    {
+      "type": "grammar",
+      "question": "Вставьте правильную форму: Meine Schwester ___ 10 Jahre alt.",
+      "options": [
+        "ist",
+        "sind",
+        "bin",
+        "bist"
+      ],
+      "correct_answer": 0,
+      "explanation": "Meine Schwester ist - моей сестре (есть)",
+      "id": 5
+    }
+  ]
+}

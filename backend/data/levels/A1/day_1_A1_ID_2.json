@@ -1,0 +1,82 @@
+{
+  "day": 1,
+  "level": "A1",
+  "title": "Немецкий язык A1 - День 1",
+  "tasks": [
+    {
+      "type": "image_choice",
+      "question": "Какое изображение соответствует слову 'Orange'?",
+      "correct_word": "Orange",
+      "image_emoji": "🍊",
+      "image_description": "апельсин",
+      "options": [
+        "🍦",
+        "🍊",
+        "🧅",
+        "🍺"
+      ],
+      "options_text": [
+        "мороженое",
+        "апельсин",
+        "лук",
+        "пиво"
+      ],
+      "correct_answer": 1,
+      "explanation": "Слово 'Orange' переводится как 'апельсин' и обозначается 🍊",
+      "id": 1
+    },
+    {
+      "type": "text_input",
+      "question": "Как переводится 'Milch'?",
+      "correct_answer": "молоко",
+      "explanation": "die Milch - молоко",
+      "id": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Как будет 'молоко' по-немецки?",
+      "options": [
+        "das Wasser",
+        "der Saft",
+        "die Milch",
+        "der Kaffee"
+      ],
+      "correct_answer": 2,
+      "explanation": "die Milch - молоко",
+      "id": 3
+    },
+    {
+      "type": "grammar",
+      "question": "Вставьте правильную форму: Es ___ heute kalt.",
+      "options": [
+        "ist",
+        "sind",
+        "bin",
+        "bist"
+      ],
+      "correct_answer": 0,
+      "explanation": "Es ist - есть (о погоде)",
+      "id": 4
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Как переводится 'die Schule'?",
+      "options": [
+        "работа",
+        "университет",
+        "школа",
+        "магазин"
+      ],
+      "correct_answer": 2,
+      "explanation": "die Schule - школа",
+      "id": 5
+    },
+    {
+      "type": "text_input",
+      "question": "Как переводится 'gelb'?",
+      "correct_answer": "желтый",
+      "explanation": "gelb - желтый",
+      "id": 6
+    }
+  ]
+}

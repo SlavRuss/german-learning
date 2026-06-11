@@ -1,0 +1,66 @@
+{
+  "day": 1,
+  "level": "A1",
+  "title": "Немецкий язык A1 - День 1",
+  "tasks": [
+    {
+      "type": "text_input",
+      "question": "Как переводится 'Apfel'?",
+      "correct_answer": "яблоко",
+      "explanation": "Apfel - яблоко",
+      "id": 1
+    },
+    {
+      "type": "grammar",
+      "question": "Вставьте правильный глагол: Sie (она) ___ gut.",
+      "options": [
+        "singt",
+        "singe",
+        "singen",
+        "singst"
+      ],
+      "correct_answer": 0,
+      "explanation": "Sie singt - она поет",
+      "id": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Как будет 'дверь' по-немецки?",
+      "options": [
+        "das Fenster",
+        "die Tür",
+        "die Wand",
+        "das Dach"
+      ],
+      "correct_answer": 1,
+      "explanation": "die Tür - дверь",
+      "id": 3
+    },
+    {
+      "type": "grammar",
+      "question": "Вставьте правильный глагол: Ich ___ ein Problem.",
+      "options": [
+        "habe",
+        "hat",
+        "hast",
+        "haben"
+      ],
+      "correct_answer": 0,
+      "explanation": "Ich habe - у меня есть",
+      "id": 4
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Как будет 'сейчас' по-немецки?",
+      "options": [
+        "bald",
+        "jetzt",
+        "später",
+        "früher"
+      ],
+      "correct_answer": 1,
+      "explanation": "jetzt - сейчас",
+      "id": 5
+    }
+  ]
+}

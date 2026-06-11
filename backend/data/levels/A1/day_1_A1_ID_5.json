@@ -1,0 +1,100 @@
+{
+  "day": 1,
+  "level": "A1",
+  "title": "Немецкий язык A1 - День 1",
+  "tasks": [
+    {
+      "type": "text_input",
+      "question": "Как будет 'до свидания' по-немецки?",
+      "correct_answer": "Auf Wiedersehen",
+      "explanation": "Auf Wiedersehen - до свидания",
+      "id": 1
+    },
+    {
+      "type": "image_matching",
+      "question": "Сопоставьте изображения с правильными немецкими словами",
+      "images": [
+        {
+          "emoji": "🍦",
+          "description": "мороженое",
+          "word": "Eis"
+        },
+        {
+          "emoji": "🧀",
+          "description": "сыр",
+          "word": "Käse"
+        },
+        {
+          "emoji": "🚁",
+          "description": "вертолёт",
+          "word": "Hubschrauber"
+        },
+        {
+          "emoji": "☕",
+          "description": "кофе",
+          "word": "Kaffee"
+        }
+      ],
+      "words": [
+        "Eis",
+        "Käse",
+        "Kaffee",
+        "Hubschrauber"
+      ],
+      "correct_pairs": [
+        {
+          "image_index": 0,
+          "word": "Eis"
+        },
+        {
+          "image_index": 1,
+          "word": "Käse"
+        },
+        {
+          "image_index": 2,
+          "word": "Hubschrauber"
+        },
+        {
+          "image_index": 3,
+          "word": "Kaffee"
+        }
+      ],
+      "explanation": "Сопоставьте каждое изображение с соответствующим немецким словом",
+      "id": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Как переводится 'der Stuhl'?",
+      "options": [
+        "стол",
+        "стул",
+        "шкаф",
+        "кровать"
+      ],
+      "correct_answer": 1,
+      "explanation": "der Stuhl - стул",
+      "id": 3
+    },
+    {
+      "type": "text_input",
+      "question": "Как переводится слово 'Haus' на русский?",
+      "correct_answer": "дом",
+      "explanation": "Haus - это дом",
+      "id": 4
+    },
+    {
+      "type": "text_input",
+      "question": "Как будет 'я' по-немецки?",
+      "correct_answer": "ich",
+      "explanation": "ich - я",
+      "id": 5
+    },
+    {
+      "type": "text_input",
+      "question": "Как переводится 'Buch'?",
+      "correct_answer": "книга",
+      "explanation": "das Buch - книга",
+      "id": 6
+    }
+  ]
+}

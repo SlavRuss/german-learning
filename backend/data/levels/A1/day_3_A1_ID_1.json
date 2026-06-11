@@ -1,0 +1,54 @@
+{
+  "day": 3,
+  "level": "A1",
+  "title": "Немецкий язык A1 - День 3",
+  "tasks": [
+    {
+      "type": "text_input",
+      "question": "Как переводится 'groß'?",
+      "correct_answer": "большой",
+      "explanation": "groß - большой",
+      "id": 1
+    },
+    {
+      "type": "text_input",
+      "question": "Как переводится 'grau'?",
+      "correct_answer": "серый",
+      "explanation": "grau - серый",
+      "id": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Как будет 'машина' по-немецки?",
+      "options": [
+        "das Buch",
+        "das Auto",
+        "das Haus",
+        "der Tisch"
+      ],
+      "correct_answer": 1,
+      "explanation": "das Auto - машина",
+      "id": 3
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Как переводится 'glauben'?",
+      "options": [
+        "видеть",
+        "слышать",
+        "верить",
+        "знать"
+      ],
+      "correct_answer": 2,
+      "explanation": "glauben - верить",
+      "id": 4
+    },
+    {
+      "type": "text_input",
+      "question": "Как будет 'пить' по-немецки?",
+      "correct_answer": "trinken",
+      "explanation": "trinken - пить",
+      "id": 5
+    }
+  ]
+}

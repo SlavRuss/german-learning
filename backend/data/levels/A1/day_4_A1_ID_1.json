@@ -1,0 +1,88 @@
+{
+  "day": 4,
+  "level": "A1",
+  "title": "Немецкий язык A1 - День 4",
+  "tasks": [
+    {
+      "type": "image_choice",
+      "question": "Какое изображение соответствует слову 'Gans'?",
+      "correct_word": "Gans",
+      "image_emoji": "🦢",
+      "image_description": "гусь",
+      "options": [
+        "🪟",
+        "🚢",
+        "🥕",
+        "🦢"
+      ],
+      "options_text": [
+        "окно",
+        "корабль",
+        "морковь",
+        "гусь"
+      ],
+      "correct_answer": 3,
+      "explanation": "Слово 'Gans' переводится как 'гусь' и обозначается 🦢",
+      "id": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Как будет 'большой' по-немецки?",
+      "options": [
+        "klein",
+        "groß",
+        "hoch",
+        "weit"
+      ],
+      "correct_answer": 1,
+      "explanation": "groß - большой",
+      "id": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Как будет 'друг' по-немецки?",
+      "options": [
+        "der Feind",
+        "der Freund",
+        "der Bekannte",
+        "der Kollege"
+      ],
+      "correct_answer": 1,
+      "explanation": "der Freund - друг",
+      "id": 3
+    },
+    {
+      "type": "text_input",
+      "question": "Как будет 'работать' по-немецки?",
+      "correct_answer": "arbeiten",
+      "explanation": "arbeiten - работать",
+      "id": 4
+    },
+    {
+      "type": "grammar",
+      "question": "Вставьте правильную форму: Meine Schwester ___ 10 Jahre alt.",
+      "options": [
+        "ist",
+        "sind",
+        "bin",
+        "bist"
+      ],
+      "correct_answer": 0,
+      "explanation": "Meine Schwester ist - моей сестре (есть)",
+      "id": 5
+    },
+    {
+      "type": "grammar",
+      "question": "Вставьте правильный артикль: ___ Ei.",
+      "options": [
+        "der",
+        "die",
+        "das",
+        "den"
+      ],
+      "correct_answer": 2,
+      "explanation": "Das Ei - яйцо (средний род)",
+      "id": 6
+    }
+  ]
+}

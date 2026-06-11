@@ -1,0 +1,1 @@
+from backend.utils.ai_generator import word_generator
